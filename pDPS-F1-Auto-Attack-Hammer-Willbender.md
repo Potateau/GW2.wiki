@@ -1,1 +1,6 @@
-http://gw2skills.net/editor/?PWQAIlVwuYisJWLO0X1RVA-DyQYhQBJsjCyv+zICFQFSAZ+DIIhxG41QhZAeFA-e
+
+GW2 Skills
+[Link](http://gw2skills.net/editor/?PWQAIlVwuYisJWLO0X1RVA-DyQYhQBJsjCyv+zICFQFSAZ+DIIhxG41QhZAeFA-e)
+
+Build Template
+[&DQEqOi41QSomDwMBLQFMARYBSAH+AP4A6RqJEgAAAAAAAAAAAAAAAAAAAAABMwAA]
